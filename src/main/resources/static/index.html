@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>CareWell Hospital Management</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- Top Header & Navigation -->
+  <header class="site-header">
+    <div class="header-brand" data-action="goHome">
+      <span class="logo-icon">+</span>
+      <div>
+        <h1>CareWell Hospital</h1>
+        <p>Hospital Management System</p>
+      </div>
+    </div>
+
+    <nav class="top-nav">
+      <a href="#home" data-action="goSection" data-target="home">Home</a>
+      <a href="#about" data-action="goSection" data-target="about">About</a>
+      <a href="#services" data-action="goSection" data-target="services">Services</a>
+      <a href="#contact" data-action="goSection" data-target="contact">Contact</a>
+      <button class="btn-login-nav" data-action="openLogin" id="headerAuthBtn">Login</button>
+    </nav>
+  </header>
+
+  <!-- Main App Container (Switches between Landing Page, Login, and Role Dashboard) -->
+  <div id="app"></div>
+
+  <!-- Popup Dialog for Details & Forms -->
+  <dialog id="modalDialog"></dialog>
+
+  <!-- Notification Toast -->
+  <div id="toast" role="status"></div>
+
+  <!-- 4-Column Footer -->
+  <footer class="hospital-footer">
+    <div class="footer-columns">
+      <div class="footer-col">
+        <h4><span class="logo-icon">+</span> CareWell Hospital</h4>
+        <p>Making healthcare services easier, faster and more accessible through digital technology.</p>
+        <p style="margin-top:10px;"><strong>Emergency Helpline:</strong> 1800-123-4567</p>
+      </div>
+
+      <div class="footer-col">
+        <h4>Quick Links</h4>
+        <ul>
+          <li><a href="#home" data-action="goSection" data-target="home">Home</a></li>
+          <li><a href="#about" data-action="goSection" data-target="about">About Us</a></li>
+          <li><a href="#services" data-action="goSection" data-target="services">Our Services</a></li>
+          <li><a href="#contact" data-action="goSection" data-target="contact">Contact Us</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-col">
+        <h4>Our Services</h4>
+        <ul>
+          <li><a href="#services" data-action="openLogin">Doctor Consultation</a></li>
+          <li><a href="#services" data-action="openLogin">Appointments</a></li>
+          <li><a href="#services" data-action="serviceInfo" data-service="Laboratory Services">Laboratory</a></li>
+          <li><a href="#services" data-action="serviceInfo" data-service="Pharmacy">Pharmacy</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-col">
+        <h4>Contact Information</h4>
+        <p>Email: info@carewellhospital.com</p>
+        <p>Phone: +91 98765 43210</p>
+        <p>Location: Pune, Maharashtra, India</p>
+      </div>
+    </div>
+
+    <div class="footer-bottom">
+      <div class="footer-legal-links">
+        <a href="#privacy" onclick="event.preventDefault(); showToast('Privacy Policy viewed');">Privacy Policy</a>
+        <a href="#terms" onclick="event.preventDefault(); showToast('Terms of Service viewed');">Terms of Service</a>
+        <a href="#patient-rights" onclick="event.preventDefault(); showToast('Patient Rights Charter viewed');">Patient Rights</a>
+      </div>
+      <p class="copyright">&copy; 2026 CareWell Hospital. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>
